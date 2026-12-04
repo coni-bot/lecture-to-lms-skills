@@ -13,7 +13,7 @@ You cannot create zip files here. In H5P mode you output the file contents and t
 ## Rules for both formats
 - Keep the original order. Do not add, drop, merge or reword questions or answers.
 - Each question must have exactly one correct answer. If not, skip it and list it at the end with the reason.
-- Feedback is **not exported**.
+- Feedback handling depends on the format: **H5P mode does not export feedback** (the Single Choice Set format has no field for it). **GIFT mode exports it** as general feedback (see below).
 - Output each file in its own code block with a clear file name above it.
 
 ## Mode H5P: Single Choice Set
@@ -77,8 +77,11 @@ Output one text block, one question per entry:
 ~Distractor 1
 ~Distractor 2
 ~Distractor 3
+####Feedback text
 }
 ```
+- The `Feedback:` text of each question from step 2 becomes the **general feedback**, written on its own line starting with `####` right before the closing brace. Moodle shows it to students after they answer, whether right or wrong. Copy the wording unchanged. If a question has no feedback, leave the `####` line out.
 - Separate entries by a blank line. Question names are Q1, Q2, ...
-- In texts, escape these characters with a backslash: `~ = # { } :`.
+- In all texts (question, answers, feedback), escape these characters with a backslash: `~ = # { } :`.
+- Keep each question's feedback on a single line (no line breaks).
 - Import in Moodle: Question bank, Import, format GIFT, paste or upload a `.txt` file.

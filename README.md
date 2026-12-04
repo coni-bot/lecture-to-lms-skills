@@ -1,12 +1,23 @@
 # Lecture Notes to LMS-ready Exercises (Open WebUI)
 
-Three Open WebUI skills for converting lecture notes into Moodle-importable exercises.
+Four Open WebUI skills for converting lecture notes into Moodle-importable exercises.
 
 ## Skills
 
-1. **step1-learning-outcomes.md** - Extract and classify 5 learning outcomes using Bloom's taxonomy
-2. **step2-multiple-choice.md** - Generate 2 MCQs per outcome with robust distractors
-3. **step3-export.md** - Export to GIFT or H5P Single Choice Set format
+### Step 1: Learning Outcomes
+- **step01-learning-outcomes.md** - Extract and classify 5 learning outcomes using Bloom's taxonomy (Anderson & Krathwohl, 2001)
+
+### Step 2: Question Generation (choose one or multiple)
+- **step02-0-multiple-choice.md** - Generate 2 MCQs per outcome with robust distractors
+- **step02-1-mixed-questions.md** - Generate mixed question types (multiple-choice, true/false, short answer)
+- **step02-2-cloze-questions.md** - Generate cloze (fill-in-the-blank) questions
+- **step02-3-categorize-tasks.md** - Categorize and tag learning tasks with metadata
+
+### Step 3: LMS Export (choose one)
+- **step03-0-export.md** - Export to H5P Single Choice Set format
+- **step03-1-gift-export.md** - Export to Moodle GIFT format
+- **step03-2-cloze-export.md** - Export cloze questions to GIFT format
+- **step03-3-h5p-dragdrop-export.md** - Export drag-and-drop activities to H5P format
 
 ## Usage
 
